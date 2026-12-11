@@ -1,0 +1,131 @@
+{
+  "version": "2.0",
+  "pipeline_stage": "validated",
+  "authors": {
+    "McNabb, Carolyn B": {
+      "orcid": "0000-0002-6434-5177",
+      "affiliations": [
+        {
+          "name": "Cardiff University Brain Research Imaging Centre, School of Psychology, Cardiff University, Cardiff, United Kingdom"
+        }
+      ]
+    },
+    "Driver, Ian D": {
+      "orcid": "0000-0001-6815-0134"
+    },
+    "Hyde, Vanessa": {},
+    "Hughes, Garin": {},
+    "Chandler, Hannah L": {},
+    "Thomas, Hannah": {},
+    "Allen, Christopher": {},
+    "Messaritaki, Eirini": {},
+    "Hodgetts, Carl J": {},
+    "Hedge, Craig": {},
+    "Engel, Maria": {},
+    "Standen, Sophie F": {},
+    "Morgan, Emma L": {},
+    "Stylianopoulou, Elena": {},
+    "Manalova, Svetla": {},
+    "Reed, Lucie": {},
+    "Ploszajski, Matthew": {},
+    "Drakesmith, Mark": {},
+    "Germuska, Michael": {
+      "orcid": "0000-0003-0580-4350"
+    },
+    "Shaw, Alexander D": {},
+    "Mueller, Lars": {},
+    "Rossiter, Holly": {},
+    "Davies-Jenkins, Christopher W": {},
+    "Lancaster, Tom": {},
+    "Evans, C John": {
+      "orcid": "0000-0002-6619-4245"
+    },
+    "Owen, David": {
+      "orcid": "0000-0002-4028-0591"
+    },
+    "Perry, Gavin": {},
+    "Kusmia, Slawomir": {
+      "orcid": "0000-0003-1328-3014"
+    },
+    "Lambe, Emily": {},
+    "Partridge, Adam M": {},
+    "Cooper, Allison": {},
+    "Hobden, Peter": {},
+    "Lu, Hanzhang": {},
+    "Graham, Kim S": {},
+    "Lawrence, Andrew D": {},
+    "Wise, Richard G": {},
+    "Walters, James T R": {},
+    "Sumner, Petroc": {},
+    "Singh, Krish D": {},
+    "Jones, Derek K": {}
+  },
+  "related_identifiers": [
+    {
+      "identifier": "10.12751/g-node.5mv3bf",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "10.1038/s41597-024-04154-7",
+      "identifier_type": "DOI",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm001386",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm001386",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    }
+  ],
+  "title": "The Welsh Advanced Neuroimaging Database (WAND) (MEG-only subset)",
+  "license": "CC-BY-SA-4.0",
+  "dataset_type": "raw",
+  "resource_type_general": "Dataset",
+  "modalities": [
+    "meg"
+  ],
+  "resource_type_specific": "MEG Dataset",
+  "sizes": [
+    "790 GB (820 files)"
+  ],
+  "formats": [
+    ".fif",
+    ".html",
+    ".json",
+    ".md",
+    ".tsv"
+  ],
+  "description": "This dataset is the MEG-only subset of the Welsh Advanced Neuroimaging Database (WAND), containing whole-head 275-channel CTF magnetoencephalography recordings from 167 participants. It comprises 818 task and resting-state recordings covering visual, resting, auditory-motor, mismatch negativity, Simon, and Sternberg tasks, converted to BIDS-MEG .fif format with header anonymization. Multi-modal MRI, MRS, and TMS sessions from the full WAND resource are excluded.",
+  "methods_description": "MEG was recorded at the Cardiff University Brain Research Imaging Centre using a 275-channel whole-head axial gradiometer CTF system at 1200 Hz with third-order synthetic gradiometer correction and 50 Hz power line frequency. Tasks included visual grating, eyes-open rest, cued auditory-motor, auditory oddball (MMN), visuomotor Simon conflict, and Sternberg working memory. Original CTF .ds recordings were converted to continuous BIDS-MEG .fif files, removing operator/workstation paths from metadata.",
+  "keywords": [
+    {
+      "term": "Magnetoencephalography",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D015225"
+    },
+    {
+      "term": "MEG"
+    },
+    {
+      "term": "resting state"
+    },
+    {
+      "term": "auditory mismatch negativity"
+    },
+    {
+      "term": "working memory"
+    },
+    {
+      "term": "Simon task"
+    },
+    {
+      "term": "CTF"
+    }
+  ],
+  "source_hash": "1a5a1ae5a5bb2b11164e91060ad20d3dcf5d20994d3be376e25eb5eab2836a45"
+}
