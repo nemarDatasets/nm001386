@@ -1,0 +1,40 @@
+{
+  "onset": {
+    "Description": "Event onset time from CTF MarkerFile / stimulus trigger",
+    "Units": "s",
+    "LongName": "Event onset"
+  },
+  "duration": {
+    "Description": "Event marker duration",
+    "Units": "s",
+    "LongName": "Event duration"
+  },
+  "trial_type": {
+    "Description": "CTF stimulus / response trigger marker label",
+    "LongName": "Event category"
+  },
+  "sample": {
+    "LongName": "Event sample",
+    "Description": "Onset of the event according to the sampling scheme of the recorded modality: the sample index in the recording file the events.tsv accompanies, the first sample being 0."
+  },
+  "value": {
+    "LongName": "Event marker value",
+    "Description": "Marker value associated with the event, as stored in the source (trigger code or event code).",
+    "Levels": {
+      "1": "not documented upstream",
+      "2": "not documented upstream",
+      "3": "not documented upstream",
+      "4": "not documented upstream",
+      "5": "not documented upstream",
+      "6": "not documented upstream",
+      "7": "not documented upstream",
+      "8": "not documented upstream",
+      "9": "not documented upstream",
+      "10": "not documented upstream",
+      "11": "not documented upstream",
+      "12": "not documented upstream",
+      "13": "not documented upstream",
+      "14": "Trial6"
+    }
+  }
+}

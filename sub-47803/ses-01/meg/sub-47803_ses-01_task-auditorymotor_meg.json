@@ -1,0 +1,29 @@
+{
+  "TaskName": "Auditory-Motor Integration",
+  "Manufacturer": "CTF",
+  "PowerLineFrequency": 50,
+  "SamplingFrequency": 1200.0,
+  "SoftwareFilters": {
+    "SpatialCompensation": {
+      "GradientOrder": 0
+    }
+  },
+  "RecordingDuration": 508.4791666666667,
+  "RecordingType": "continuous",
+  "DewarPosition": "n/a",
+  "DigitizedLandmarks": true,
+  "DigitizedHeadPoints": false,
+  "MEGChannelCount": 273,
+  "MEGREFChannelCount": 29,
+  "ContinuousHeadLocalization": true,
+  "HeadCoilFrequency": [],
+  "EEGChannelCount": 4,
+  "EOGChannelCount": 0,
+  "ECGChannelCount": 0,
+  "EMGChannelCount": 0,
+  "MiscChannelCount": 36,
+  "TriggerChannelCount": 0,
+  "TaskDescription": "Cued auditory-motor sensorimotor synchronization task.",
+  "ManufacturersModelName": "CTF-275",
+  "InstitutionName": "Cardiff University Brain Research Imaging Centre (CUBRIC), Cardiff University, UK"
+}

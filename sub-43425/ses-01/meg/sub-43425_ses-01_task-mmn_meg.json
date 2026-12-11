@@ -1,0 +1,29 @@
+{
+  "TaskName": "Auditory Mismatch Negativity (MMN)",
+  "Manufacturer": "CTF",
+  "PowerLineFrequency": 50,
+  "SamplingFrequency": 1200.0,
+  "SoftwareFilters": {
+    "SpatialCompensation": {
+      "GradientOrder": 3
+    }
+  },
+  "RecordingDuration": 963.9191666666667,
+  "RecordingType": "continuous",
+  "DewarPosition": "n/a",
+  "DigitizedLandmarks": true,
+  "DigitizedHeadPoints": false,
+  "MEGChannelCount": 273,
+  "MEGREFChannelCount": 29,
+  "ContinuousHeadLocalization": true,
+  "HeadCoilFrequency": [],
+  "EEGChannelCount": 4,
+  "EOGChannelCount": 0,
+  "ECGChannelCount": 0,
+  "EMGChannelCount": 0,
+  "MiscChannelCount": 34,
+  "TriggerChannelCount": 0,
+  "TaskDescription": "Passive auditory oddball paradigm eliciting mismatch negativity.",
+  "ManufacturersModelName": "CTF-275",
+  "InstitutionName": "Cardiff University Brain Research Imaging Centre (CUBRIC), Cardiff University, UK"
+}

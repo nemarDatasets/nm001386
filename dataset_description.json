@@ -1,0 +1,63 @@
+{
+  "Name": "The Welsh Advanced Neuroimaging Database (WAND) (MEG-only subset)",
+  "BIDSVersion": "1.10.0",
+  "DatasetType": "raw",
+  "License": "CC-BY-SA-4.0",
+  "Version": "1.0.0",
+  "Authors": [
+    "McNabb, Carolyn B",
+    "Driver, Ian D",
+    "Hyde, Vanessa",
+    "Hughes, Garin",
+    "Chandler, Hannah L",
+    "Thomas, Hannah",
+    "Allen, Christopher",
+    "Messaritaki, Eirini",
+    "Hodgetts, Carl J",
+    "Hedge, Craig",
+    "Engel, Maria",
+    "Standen, Sophie F",
+    "Morgan, Emma L",
+    "Stylianopoulou, Elena",
+    "Manalova, Svetla",
+    "Reed, Lucie",
+    "Ploszajski, Matthew",
+    "Drakesmith, Mark",
+    "Germuska, Michael",
+    "Shaw, Alexander D",
+    "Mueller, Lars",
+    "Rossiter, Holly",
+    "Davies-Jenkins, Christopher W",
+    "Lancaster, Tom",
+    "Evans, C John",
+    "Owen, David",
+    "Perry, Gavin",
+    "Kusmia, Slawomir",
+    "Lambe, Emily",
+    "Partridge, Adam M",
+    "Cooper, Allison",
+    "Hobden, Peter",
+    "Lu, Hanzhang",
+    "Graham, Kim S",
+    "Lawrence, Andrew D",
+    "Wise, Richard G",
+    "Walters, James T R",
+    "Sumner, Petroc",
+    "Singh, Krish D",
+    "Jones, Derek K"
+  ],
+  "EthicsApprovals": [
+    "The study was approved by the Cardiff University School of Psychology Research Ethics Committee (EC.18.08.14.5332RA3). All participants gave informed written consent and gave permission for their anonymised data to be shared with researchers in other organisations and deposited in publicly accessible databases."
+  ],
+  "ReferencesAndLinks": [
+    "https://doi.org/10.1038/s41597-024-04154-7"
+  ],
+  "SourceDatasets": [
+    {
+      "URL": "https://doi.gin.g-node.org/10.12751/g-node.5mv3bf",
+      "DOI": "10.12751/g-node.5mv3bf",
+      "Version": "1.0"
+    }
+  ],
+  "HowToAcknowledge": "Please cite the original data release and associated publication listed in SourceDatasets and ReferencesAndLinks."
+}

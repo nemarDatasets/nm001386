@@ -1,0 +1,43 @@
+{
+    "MEGCoordinateSystem": "ElektaNeuromag",
+    "MEGCoordinateUnits": "m",
+    "MEGCoordinateSystemDescription": "RAS orientation and the origin between the ears",
+    "HeadCoilCoordinates": {
+        "NAS": [
+            1.0408340855860843e-17,
+            0.08984306063601676,
+            0.0
+        ],
+        "LPA": [
+            -0.07297118924099782,
+            -8.29579133425752e-18,
+            0.0
+        ],
+        "RPA": [
+            0.07722222525261441,
+            9.284849064254766e-18,
+            0.0
+        ]
+    },
+    "HeadCoilCoordinateSystem": "ElektaNeuromag",
+    "HeadCoilCoordinateUnits": "m",
+    "AnatomicalLandmarkCoordinates": {
+        "NAS": [
+            1.0408340855860843e-17,
+            0.08984306063601676,
+            0.0
+        ],
+        "LPA": [
+            -0.07297118924099782,
+            -8.29579133425752e-18,
+            0.0
+        ],
+        "RPA": [
+            0.07722222525261441,
+            9.284849064254766e-18,
+            0.0
+        ]
+    },
+    "AnatomicalLandmarkCoordinateSystem": "ElektaNeuromag",
+    "AnatomicalLandmarkCoordinateUnits": "m"
+}

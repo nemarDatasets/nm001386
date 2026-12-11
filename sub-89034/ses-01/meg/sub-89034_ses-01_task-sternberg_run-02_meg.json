@@ -1,0 +1,29 @@
+{
+  "TaskName": "Sternberg Working Memory",
+  "Manufacturer": "CTF",
+  "PowerLineFrequency": 50,
+  "SamplingFrequency": 1200.0,
+  "SoftwareFilters": {
+    "SpatialCompensation": {
+      "GradientOrder": 3
+    }
+  },
+  "RecordingDuration": 599.9991666666666,
+  "RecordingType": "continuous",
+  "DewarPosition": "n/a",
+  "DigitizedLandmarks": true,
+  "DigitizedHeadPoints": false,
+  "MEGChannelCount": 271,
+  "MEGREFChannelCount": 29,
+  "ContinuousHeadLocalization": true,
+  "HeadCoilFrequency": [],
+  "EEGChannelCount": 4,
+  "EOGChannelCount": 0,
+  "ECGChannelCount": 0,
+  "EMGChannelCount": 0,
+  "MiscChannelCount": 34,
+  "TriggerChannelCount": 0,
+  "TaskDescription": "Visual Sternberg working memory encoding, maintenance, and probe recognition task.",
+  "ManufacturersModelName": "CTF-275",
+  "InstitutionName": "Cardiff University Brain Research Imaging Centre (CUBRIC), Cardiff University, UK"
+}
