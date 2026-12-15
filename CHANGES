@@ -1,2 +1,2 @@
-1.0.0 2026-12-11
+1.0.0 2026-12-15
   - Initial BIDS-MEG FIF conversion (header-anonymized from CTF .ds, 167 MEG participants, 818 runs, 166.65 h) from WAND GIN 10.12751/g-node.5mv3bf.
