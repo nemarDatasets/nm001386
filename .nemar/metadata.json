@@ -1,6 +1,11 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
+  "title": "The Welsh Advanced Neuroimaging Database (WAND) (MEG-only subset)",
+  "description": "This dataset is the MEG-only subset of the Welsh Advanced Neuroimaging Database (WAND), providing whole-head 275-channel CTF magnetoencephalography recordings from 167 participants. It includes 818 task and resting-state recordings covering visual, resting, auditory-motor, mismatch negativity, Simon, and Sternberg tasks. Recordings were converted to header-anonymized BIDS-MEG .fif files, preserving continuous raw waveforms and event annotations.",
+  "methods_description": "MEG was recorded at Cardiff University Brain Research Imaging Centre using a 275-channel whole-head axial gradiometer CTF system at 1200 Hz with third-order synthetic gradiometer correction and 50 Hz power line frequency. Participants completed visual grating, eyes-open resting, cued auditory-motor, auditory oddball (MMN), visuomotor Simon, and Sternberg working memory tasks. Original CTF .ds recordings were converted to BIDS-MEG .fif format.",
+  "license": "CC-BY-SA-4.0",
+  "dataset_type": "raw",
   "authors": {
     "McNabb, Carolyn B": {
       "orcid": "0000-0002-6434-5177",
@@ -60,6 +65,31 @@
     "Singh, Krish D": {},
     "Jones, Derek K": {}
   },
+  "keywords": [
+    {
+      "term": "MEG"
+    },
+    {
+      "term": "Magnetoencephalography",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D015225"
+    },
+    {
+      "term": "resting state"
+    },
+    {
+      "term": "mismatch negativity"
+    },
+    {
+      "term": "working memory"
+    },
+    {
+      "term": "Simon task"
+    },
+    {
+      "term": "CTF"
+    }
+  ],
   "related_identifiers": [
     {
       "identifier": "10.12751/g-node.5mv3bf",
@@ -82,14 +112,11 @@
       "relation_type": "IsDescribedBy"
     }
   ],
-  "title": "The Welsh Advanced Neuroimaging Database (WAND) (MEG-only subset)",
-  "license": "CC-BY-SA-4.0",
-  "dataset_type": "raw",
   "resource_type_general": "Dataset",
+  "resource_type_specific": "MEG Dataset",
   "modalities": [
     "meg"
   ],
-  "resource_type_specific": "MEG Dataset",
   "sizes": [
     "790 GB (820 files)"
   ],
@@ -99,33 +126,6 @@
     ".json",
     ".md",
     ".tsv"
-  ],
-  "description": "This dataset is the MEG-only subset of the Welsh Advanced Neuroimaging Database (WAND), containing whole-head 275-channel CTF magnetoencephalography recordings from 167 participants. It comprises 818 task and resting-state recordings covering visual, resting, auditory-motor, mismatch negativity, Simon, and Sternberg tasks, converted to BIDS-MEG .fif format with header anonymization. Multi-modal MRI, MRS, and TMS sessions from the full WAND resource are excluded.",
-  "methods_description": "MEG was recorded at the Cardiff University Brain Research Imaging Centre using a 275-channel whole-head axial gradiometer CTF system at 1200 Hz with third-order synthetic gradiometer correction and 50 Hz power line frequency. Tasks included visual grating, eyes-open rest, cued auditory-motor, auditory oddball (MMN), visuomotor Simon conflict, and Sternberg working memory. Original CTF .ds recordings were converted to continuous BIDS-MEG .fif files, removing operator/workstation paths from metadata.",
-  "keywords": [
-    {
-      "term": "Magnetoencephalography",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D015225"
-    },
-    {
-      "term": "MEG"
-    },
-    {
-      "term": "resting state"
-    },
-    {
-      "term": "auditory mismatch negativity"
-    },
-    {
-      "term": "working memory"
-    },
-    {
-      "term": "Simon task"
-    },
-    {
-      "term": "CTF"
-    }
   ],
   "source_hash": "1a5a1ae5a5bb2b11164e91060ad20d3dcf5d20994d3be376e25eb5eab2836a45"
 }
