@@ -10,7 +10,14 @@ This NEMAR repository provides the raw MEG cohort from WAND (167 participants wi
 
 ## Acquisition Details
 
-- **Scanner**: 275-channel whole-head axial gradiometer CTF MEG system (`Manufacturer = "CTF"`, `ManufacturersModelName = "CTF-275"`, `SamplingFrequency = 1200 Hz` for `674` recordings and `600 Hz` for `144` recordings, as given in each recording's `*_meg.json`, `PowerLineFrequency = 50 Hz`, Cardiff University Brain Research Imaging Centre / CUBRIC, UK).
+- **Scanner**: whole-head CTF MEG system (`Manufacturer = "CTF"`, `ManufacturersModelName = "CTF-275"`, `SamplingFrequency = 1200 Hz` for `674` recordings and `600 Hz` for `144` recordings, as given in each recording's `*_meg.json`, `PowerLineFrequency = 50 Hz`, Cardiff University Brain Research Imaging Centre / CUBRIC, UK).
+- **Channels per recording**: every BIDS recording has a `*_channels.tsv` table. The total channel count per recording is `337`, `338`, `339`, `340`, `341`, `342`, `343`, `344`, or `350` (across all `818` recordings: `12`, `68`, `117`, `197`, `290`, `71`, `61`, `1`, and `1` recordings respectively; median `341`). Each recording comprises:
+  - `271`–`274` MEG axial gradiometers (`MEGGRADAXIAL`; `274` in `375` recordings, `273` in `231`, `272` in `153`, `271` in `59`);
+  - `20` MEG gradiometer reference channels (`MEGREFGRADAXIAL`) and `9` MEG magnetometer reference channels (`MEGREFMAG`) in every recording;
+  - `4` EEG channels (`EEG`) in `817` recordings and `3` in one;
+  - `MISC` channels (stimulus, auxiliary and other non-MEG signals): `33` in `124` recordings, `34` in `496`, `35` in `43`, `36` in `153`, and `37` and `43` in one recording each.
+
+  The per-recording counts are the `*_channels.tsv` rows; the CTF-275 name refers to the acquisition system, not to a fixed number of channels per file.
 - **Tasks (`ses-01`)**: `visual` (visual grating), `resting` (eyes-open rest), `auditorymotor` (cued auditory-motor task), `mmn` (auditory oddball), `simon` (visuomotor Simon conflict), and `sternberg` (`run-01`, `run-02` working memory).
 
 ## Ethics and Source Links
@@ -26,8 +33,27 @@ This NEMAR repository provides the raw MEG cohort from WAND (167 participants wi
 
 ## Directory layout
 
-- `dataset_description.json`, `CHANGES`, `README.md`: BIDS dataset metadata and release notes.
-- `participants.tsv`, `participants.json`: Subject demographics and metadata.
-- `events.json`: Shared event field definitions.
-- `sub-*/`: Per-subject BIDS MEG/EEG directories.
-- `derivatives/`: Derived quality-control outputs.
+Top level:
+
+- `LICENSE`: CC-BY-SA-4.0 license text.
+- `dataset_description.json`: BIDS dataset metadata (`DatasetType = "raw"`, `Version = "1.0.1"`).
+- `CHANGES`: release notes, one tab-delimited `X.Y.Z<TAB>YYYY-MM-DD` header per version.
+- `README.md`: this file.
+- `participants.tsv`, `participants.json`: participant table (167 MEG participants) and column definitions.
+- `events.json`: shared event field definitions.
+- `sub-<label>/` (167 directories): one BIDS subject per participant.
+
+Per subject (`sub-<label>/ses-01/`):
+
+- `sub-<label>_ses-01_scans.tsv`: scan table (one per subject, 167 in total).
+- `meg/`: the MEG recordings for `ses-01`:
+  - `sub-<label>_ses-01_task-<task>_meg.fif`: continuous CTF MEG recording (818 in total).
+  - `sub-<label>_ses-01_task-<task>_meg.json`: recording sidecar (sampling rate, channel counts, software filters).
+  - `sub-<label>_ses-01_task-<task>_channels.tsv`: per-recording channel table (818 in total).
+  - `sub-<label>_ses-01_task-<task>_events.tsv`: stimulus and marker events for each task recording (651 in total). Resting-state recordings (`task-resting`, 167 in total) have no `*_events.tsv`.
+  - `sub-<label>_ses-01_coordsystem.json`: coordinate-system description (one per subject, 167 in total).
+  - Sternberg recordings carry `run-01` and `run-02` in the filename (`task-sternberg_run-01`, `task-sternberg_run-02`).
+
+Derivatives (`derivatives/neuralreport/`): automated quality-control output with four files: `README.md`, `dataset_description.json`, `report.html` (self-contained inline SVG), and `summary.json`.
+
+Repository metadata (not part of the BIDS dataset): `.bidsignore`, `.gitignore`, `.github/` (workflows), and `.nemar/metadata.json`.
