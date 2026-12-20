@@ -2,7 +2,7 @@
 
 ## Overview
 
-Whole-head CTF 275-channel magnetoencephalography (MEG; `1200 Hz`, third-order synthetic gradiometer, continuous BIDS-MEG `.fif` conversion) from all 167 MEG participants (`818` task and resting-state recordings totaling `166.65` header-measured hours across `visual`, `resting`, `auditorymotor`, `mmn`, `simon`, and `sternberg` tasks) from the Welsh Advanced Neuroimaging Database (`WAND`, GIN `10.12751/g-node.5mv3bf`, `CC-BY-SA-4.0`; McNabb et al., 2025, *Scientific Data*, `PMC11803114`).
+Whole-head CTF 275-channel magnetoencephalography (MEG; `1200 Hz` for `674` recordings and `600 Hz` for `144`, per each recording's `*_meg.json` `SamplingFrequency`; third-order synthetic gradiometer, continuous BIDS-MEG `.fif` conversion) from all 167 MEG participants (`818` task and resting-state recordings totaling `166.65` header-measured hours across `visual`, `resting`, `auditorymotor`, `mmn`, `simon`, and `sternberg` tasks) from the Welsh Advanced Neuroimaging Database (`WAND`, GIN `10.12751/g-node.5mv3bf`, `CC-BY-SA-4.0`; McNabb et al., 2025, *Scientific Data*, `PMC11803114`).
 
 ## Subset Scope and Format Conversion Rationale
 
@@ -10,7 +10,7 @@ This NEMAR repository provides the raw MEG cohort from WAND (167 participants wi
 
 ## Acquisition Details
 
-- **Scanner**: 275-channel whole-head axial gradiometer CTF MEG system (`Manufacturer = "CTF"`, `ManufacturersModelName = "CTF-275"`, `SamplingFrequency = 1200 Hz`, `PowerLineFrequency = 50 Hz`, Cardiff University Brain Research Imaging Centre / CUBRIC, UK).
+- **Scanner**: 275-channel whole-head axial gradiometer CTF MEG system (`Manufacturer = "CTF"`, `ManufacturersModelName = "CTF-275"`, `SamplingFrequency = 1200 Hz` for `674` recordings and `600 Hz` for `144` recordings, as given in each recording's `*_meg.json`, `PowerLineFrequency = 50 Hz`, Cardiff University Brain Research Imaging Centre / CUBRIC, UK).
 - **Tasks (`ses-01`)**: `visual` (visual grating), `resting` (eyes-open rest), `auditorymotor` (cued auditory-motor task), `mmn` (auditory oddball), `simon` (visuomotor Simon conflict), and `sternberg` (`run-01`, `run-02` working memory).
 
 ## Ethics and Source Links
