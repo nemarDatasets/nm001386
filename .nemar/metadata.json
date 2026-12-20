@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "The Welsh Advanced Neuroimaging Database (WAND) (MEG-only subset)",
-  "description": "This dataset is the MEG-only subset of the Welsh Advanced Neuroimaging Database (WAND), comprising whole-head 275-channel CTF magnetoencephalography recordings from 167 participants. It includes 818 task and resting-state recordings (visual grating, resting, auditory-motor, auditory oddball/MMN, Simon, and Sternberg working memory tasks) acquired at CUBRIC, Cardiff University. Recordings were converted to header-anonymized BIDS-MEG .fif files, while MRI, MRS and TMS sessions of the full WAND resource are excluded.",
-  "methods_description": "MEG was recorded with a 275-channel whole-head axial gradiometer CTF system at CUBRIC (Cardiff University) at 1200 Hz or 600 Hz sampling rate, with third-order synthetic gradiometers and 50 Hz power line frequency. Participants performed visual, resting, auditory-motor, MMN, Simon and Sternberg tasks. Original CTF .ds recordings were converted to continuous BIDS-MEG .fif files with stimulus annotations in events.tsv.",
+  "description": "A MEG-only subset of the Welsh Advanced Neuroimaging Database (WAND), providing continuous whole-head CTF 275-channel magnetoencephalography recordings from 167 participants. The 818 recordings cover resting-state and task paradigms (visual grating, auditory-motor, auditory mismatch negativity, Simon conflict, and Sternberg working memory). Data were converted to header-anonymized BIDS-MEG .fif files, and the multi-modal MRI, MRS, and TMS sessions of the parent database are excluded.",
+  "methods_description": "Recordings were acquired on a whole-head CTF 275-channel MEG system at CUBRIC, Cardiff University, at 1200 Hz or 600 Hz with third-order synthetic gradiometers and 50 Hz power line frequency. Each recording includes MEG axial gradiometers, reference channels, EEG channels, and auxiliary channels. The original CTF .ds data were converted to BIDS-MEG .fif format.",
   "license": "CC-BY-SA-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -67,21 +67,21 @@
   },
   "keywords": [
     {
-      "term": "MEG"
-    },
-    {
       "term": "Magnetoencephalography",
       "subject_scheme": "MeSH",
       "value_uri": "http://id.nlm.nih.gov/mesh/D015225"
     },
     {
+      "term": "MEG"
+    },
+    {
       "term": "resting state"
     },
     {
-      "term": "working memory"
+      "term": "auditory mismatch negativity"
     },
     {
-      "term": "mismatch negativity"
+      "term": "working memory"
     },
     {
       "term": "Simon task"
@@ -128,5 +128,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "c743df080f4f171a27cf6a4c00baa21e2789418369d4eedfee73afade705960a"
+  "source_hash": "2a00ca292e1f7a9a575aec85f8ef005c4e10f376caa363ced60cafd3fb9863c4"
 }
