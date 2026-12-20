@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "The Welsh Advanced Neuroimaging Database (WAND) (MEG-only subset)",
-  "description": "This dataset is the MEG-only subset of the Welsh Advanced Neuroimaging Database (WAND), providing whole-head 275-channel CTF magnetoencephalography from 167 participants. It comprises 818 task and resting-state recordings, including visual grating, resting, auditory-motor, mismatch negativity, Simon conflict, and Sternberg working memory tasks. Recordings were converted to header-anonymized BIDS-MEG .fif files while preserving continuous raw waveforms and event annotations.",
-  "methods_description": "Data were acquired with a 275-channel whole-head axial gradiometer CTF MEG system at the Cardiff University Brain Research Imaging Centre (CUBRIC), with sampling rates of 1200 Hz or 600 Hz, third-order synthetic gradiometers, and 50 Hz power line frequency. Participants performed visual, resting, auditory-motor, MMN oddball, Simon, and Sternberg tasks in a single session. Original CTF .ds recordings were converted to BIDS-MEG .fif format.",
+  "description": "This dataset is the MEG-only subset of the Welsh Advanced Neuroimaging Database (WAND), comprising whole-head 275-channel CTF magnetoencephalography recordings from 167 participants. It includes 818 task and resting-state recordings (visual grating, resting, auditory-motor, auditory oddball/MMN, Simon, and Sternberg working memory tasks) acquired at CUBRIC, Cardiff University. Recordings were converted to header-anonymized BIDS-MEG .fif files, while MRI, MRS and TMS sessions of the full WAND resource are excluded.",
+  "methods_description": "MEG was recorded with a 275-channel whole-head axial gradiometer CTF system at CUBRIC (Cardiff University) at 1200 Hz or 600 Hz sampling rate, with third-order synthetic gradiometers and 50 Hz power line frequency. Participants performed visual, resting, auditory-motor, MMN, Simon and Sternberg tasks. Original CTF .ds recordings were converted to continuous BIDS-MEG .fif files with stimulus annotations in events.tsv.",
   "license": "CC-BY-SA-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -128,5 +128,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "90df677c3b0fcae7fd93cc6e41473d44429a841cb9f03553681145f7299c5d57"
+  "source_hash": "c743df080f4f171a27cf6a4c00baa21e2789418369d4eedfee73afade705960a"
 }
