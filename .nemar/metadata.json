@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "The Welsh Advanced Neuroimaging Database (WAND) (MEG-only subset)",
-  "description": "This dataset is the MEG-only subset of the Welsh Advanced Neuroimaging Database (WAND), providing whole-head 275-channel CTF magnetoencephalography recordings from 167 participants. It includes 818 task and resting-state recordings covering visual, resting, auditory-motor, mismatch negativity, Simon, and Sternberg tasks. Recordings were converted to header-anonymized BIDS-MEG .fif files, preserving continuous raw waveforms and event annotations.",
-  "methods_description": "MEG was recorded at Cardiff University Brain Research Imaging Centre using a 275-channel whole-head axial gradiometer CTF system at 1200 Hz with third-order synthetic gradiometer correction and 50 Hz power line frequency. Participants completed visual grating, eyes-open resting, cued auditory-motor, auditory oddball (MMN), visuomotor Simon, and Sternberg working memory tasks. Original CTF .ds recordings were converted to BIDS-MEG .fif format.",
+  "description": "This dataset is the MEG-only subset of the Welsh Advanced Neuroimaging Database (WAND), providing whole-head 275-channel CTF magnetoencephalography from 167 participants. It comprises 818 task and resting-state recordings, including visual grating, resting, auditory-motor, mismatch negativity, Simon conflict, and Sternberg working memory tasks. Recordings were converted to header-anonymized BIDS-MEG .fif files while preserving continuous raw waveforms and event annotations.",
+  "methods_description": "Data were acquired with a 275-channel whole-head axial gradiometer CTF MEG system at the Cardiff University Brain Research Imaging Centre (CUBRIC), with sampling rates of 1200 Hz or 600 Hz, third-order synthetic gradiometers, and 50 Hz power line frequency. Participants performed visual, resting, auditory-motor, MMN oddball, Simon, and Sternberg tasks in a single session. Original CTF .ds recordings were converted to BIDS-MEG .fif format.",
   "license": "CC-BY-SA-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -78,10 +78,10 @@
       "term": "resting state"
     },
     {
-      "term": "mismatch negativity"
+      "term": "working memory"
     },
     {
-      "term": "working memory"
+      "term": "mismatch negativity"
     },
     {
       "term": "Simon task"
@@ -125,7 +125,8 @@
     ".html",
     ".json",
     ".md",
-    ".tsv"
+    ".tsv",
+    ".yml"
   ],
-  "source_hash": "1a5a1ae5a5bb2b11164e91060ad20d3dcf5d20994d3be376e25eb5eab2836a45"
+  "source_hash": "90df677c3b0fcae7fd93cc6e41473d44429a841cb9f03553681145f7299c5d57"
 }
