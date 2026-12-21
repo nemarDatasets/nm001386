@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "The Welsh Advanced Neuroimaging Database (WAND) (MEG-only subset)",
-  "description": "A MEG-only subset of the Welsh Advanced Neuroimaging Database (WAND), providing continuous whole-head CTF 275-channel magnetoencephalography recordings from 167 participants. The 818 recordings cover resting-state and task paradigms (visual grating, auditory-motor, auditory mismatch negativity, Simon conflict, and Sternberg working memory). Data were converted to header-anonymized BIDS-MEG .fif files, and the multi-modal MRI, MRS, and TMS sessions of the parent database are excluded.",
-  "methods_description": "Recordings were acquired on a whole-head CTF 275-channel MEG system at CUBRIC, Cardiff University, at 1200 Hz or 600 Hz with third-order synthetic gradiometers and 50 Hz power line frequency. Each recording includes MEG axial gradiometers, reference channels, EEG channels, and auxiliary channels. The original CTF .ds data were converted to BIDS-MEG .fif format.",
+  "description": "This dataset is the MEG-only subset of the Welsh Advanced Neuroimaging Database (WAND), containing whole-head CTF 275-channel magnetoencephalography recordings from 167 participants. It includes 818 task and resting-state recordings covering visual, resting, auditory-motor, mismatch negativity, Simon, and Sternberg working-memory paradigms. Recordings were converted to BIDS-MEG .fif format with header anonymization, and the multi-modal MRI, MRS and TMS data from the parent resource are excluded.",
+  "methods_description": "Data were acquired on a whole-head CTF 275-channel MEG system at the Cardiff University Brain Research Imaging Centre (CUBRIC). Sampling rates were 1200 Hz or 600 Hz with third-order synthetic gradiometers and a 50 Hz power line frequency. Each recording includes MEG axial gradiometers, reference channels, EEG channels and auxiliary channels. Tasks included visual grating, eyes-open rest, cued auditory-motor, auditory oddball, visuomotor Simon, and Sternberg working memory. Original CTF .ds recordings were converted to continuous BIDS-MEG .fif files.",
   "license": "CC-BY-SA-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -75,19 +75,19 @@
       "term": "MEG"
     },
     {
-      "term": "resting state"
+      "term": "CTF 275"
     },
     {
-      "term": "auditory mismatch negativity"
+      "term": "resting state"
     },
     {
       "term": "working memory"
     },
     {
-      "term": "Simon task"
+      "term": "mismatch negativity"
     },
     {
-      "term": "CTF"
+      "term": "Simon task"
     }
   ],
   "related_identifiers": [
@@ -128,5 +128,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "2a00ca292e1f7a9a575aec85f8ef005c4e10f376caa363ced60cafd3fb9863c4"
+  "source_hash": "bc9ef43f4eda0cc5104b9967bd4c7666c1c18dce803d4933938cc8e1ec1f4389"
 }
