@@ -1,5 +1,9 @@
+1.0.2	2026-12-21
+  - events.json and *_events.tsv: standardized numeric value codes 1-to-1 per distinct trial_type across all 651 event files and updated root events.json Levels accordingly.
+  - README.md: removed internal CLI command name under Derivatives and clarified full-818 vs 64-sidecar channel count sampling.
+  - CHANGES and dataset_description.json: corrected LICENSE entry wording in 1.0.1 and bumped Version to 1.0.2.
 1.0.1	2026-12-20
-  - Added the LICENSE file (CC-BY-SA-4.0, verbatim from the upstream declaration in dataset_description.json).
+  - Added the official CC-BY-SA-4.0 LICENSE file matching dataset_description.json License.
   - README: stated exact per-recording channel counts for all 818 BIDS recordings (337, 338, 339, 340, 341, 342, 343, 344, and 350 total channels; median 341), with the channels.tsv type breakdown, and documented the sidecar sampling rates.
   - README: rewrote the Directory layout section to list the files that are present on disk.
   - dataset_description.json: Version 1.0.0 -> 1.0.1.
