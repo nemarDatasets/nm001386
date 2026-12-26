@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "The Welsh Advanced Neuroimaging Database (WAND) (MEG-only subset)",
-  "description": "This dataset is the MEG-only subset of the Welsh Advanced Neuroimaging Database (WAND), containing whole-head CTF 275-channel magnetoencephalography recordings from 167 participants. It includes 818 task and resting-state recordings covering visual, resting, auditory-motor, mismatch negativity, Simon, and Sternberg working-memory paradigms. Recordings were converted to BIDS-MEG .fif format with header anonymization, and the multi-modal MRI, MRS and TMS data from the parent resource are excluded.",
-  "methods_description": "Data were acquired on a whole-head CTF 275-channel MEG system at the Cardiff University Brain Research Imaging Centre (CUBRIC). Sampling rates were 1200 Hz or 600 Hz with third-order synthetic gradiometers and a 50 Hz power line frequency. Each recording includes MEG axial gradiometers, reference channels, EEG channels and auxiliary channels. Tasks included visual grating, eyes-open rest, cued auditory-motor, auditory oddball, visuomotor Simon, and Sternberg working memory. Original CTF .ds recordings were converted to continuous BIDS-MEG .fif files.",
+  "description": "This dataset is the MEG-only subset of the Welsh Advanced Neuroimaging Database (WAND), containing whole-head CTF 275-channel magnetoencephalography recordings from 167 participants. It comprises 818 task and resting-state recordings covering visual, resting, auditory-motor, mismatch negativity, Simon, and Sternberg working-memory tasks. Data were converted from CTF .ds format to header-anonymized BIDS-MEG .fif files, preserving continuous waveforms and event annotations.",
+  "methods_description": "Recordings were acquired at the Cardiff University Brain Research Imaging Centre (CUBRIC) using a whole-head CTF 275-channel MEG system with third-order synthetic gradiometers, sampled at 1200 Hz or 600 Hz, with 50 Hz power line frequency. Each recording includes MEG axial gradiometers, reference channels, EEG, and auxiliary channels. Tasks included visual grating, eyes-open rest, cued auditory-motor, auditory oddball, visuomotor Simon conflict, and Sternberg working memory.",
   "license": "CC-BY-SA-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -128,5 +128,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "bc9ef43f4eda0cc5104b9967bd4c7666c1c18dce803d4933938cc8e1ec1f4389"
+  "source_hash": "5720fcf2bed0e14b63861903741e284f2790468ee72d3d7f49c8088506c46675"
 }
