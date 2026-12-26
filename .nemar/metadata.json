@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "The Welsh Advanced Neuroimaging Database (WAND) (MEG-only subset)",
-  "description": "This dataset is the MEG-only subset of the Welsh Advanced Neuroimaging Database (WAND), containing whole-head CTF 275-channel magnetoencephalography recordings from 167 participants. It comprises 818 task and resting-state recordings covering visual, resting, auditory-motor, mismatch negativity, Simon, and Sternberg working-memory tasks. Data were converted from CTF .ds format to header-anonymized BIDS-MEG .fif files, preserving continuous waveforms and event annotations.",
-  "methods_description": "Recordings were acquired at the Cardiff University Brain Research Imaging Centre (CUBRIC) using a whole-head CTF 275-channel MEG system with third-order synthetic gradiometers, sampled at 1200 Hz or 600 Hz, with 50 Hz power line frequency. Each recording includes MEG axial gradiometers, reference channels, EEG, and auxiliary channels. Tasks included visual grating, eyes-open rest, cued auditory-motor, auditory oddball, visuomotor Simon conflict, and Sternberg working memory.",
+  "description": "This dataset is the MEG-only subset of the Welsh Advanced Neuroimaging Database (WAND), providing whole-head CTF 275-channel magnetoencephalography recordings from 167 participants. It includes 818 task and resting-state recordings (visual, resting, auditory-motor, mismatch negativity, Simon, and Sternberg tasks), converted to BIDS-MEG .fif format with event annotations. Multi-modal MRI, MRS, and TMS sessions of the original WAND release are excluded.",
+  "methods_description": "MEG was acquired with a whole-head CTF 275-channel system at CUBRIC, Cardiff University, at 1200 Hz or 600 Hz, with third-order synthetic gradiometers and 50 Hz power line frequency. Participants completed visual grating, eyes-open resting, auditory-motor, auditory oddball (MMN), Simon conflict, and Sternberg working-memory tasks. Original CTF .ds recordings were converted to header-anonymized continuous BIDS-MEG .fif files.",
   "license": "CC-BY-SA-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -75,9 +75,6 @@
       "term": "MEG"
     },
     {
-      "term": "CTF 275"
-    },
-    {
       "term": "resting state"
     },
     {
@@ -88,6 +85,9 @@
     },
     {
       "term": "Simon task"
+    },
+    {
+      "term": "CTF"
     }
   ],
   "related_identifiers": [
@@ -128,5 +128,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "5720fcf2bed0e14b63861903741e284f2790468ee72d3d7f49c8088506c46675"
+  "source_hash": "60d852ed81c2ade34e0037ac910ac10e5b56a9970c6012ed0034c88bb0e7c2cc"
 }
