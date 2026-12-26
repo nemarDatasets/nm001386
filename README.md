@@ -59,3 +59,7 @@ Per subject (`sub-<label>/ses-01/`):
 Derivatives (`derivatives/neuralreport/`): automated quality-control output with four files: `README.md`, `dataset_description.json`, `report.html` (self-contained inline SVG), and `summary.json`.
 
 Repository metadata (not part of the BIDS dataset): `.bidsignore`, `.gitignore`, `.github/` (workflows), and `.nemar/metadata.json`.
+
+## Privacy and Participant Count Note
+
+This release contains 167 participants (versus 169 referenced in the upstream source description; two participants are not present in the deposited files). Free-text `ethnicity_self_report` has been removed, retaining only the standardized `ethnicity_coded` column, and `age` values have been rounded to whole years.
